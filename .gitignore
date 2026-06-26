@@ -1,0 +1,9 @@
+﻿# Build artifacts
+_gen.py
+_prep.py
+_ctx.json
+_parts/
+
+# System files
+.agents/
+.codex/
